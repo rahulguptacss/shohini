@@ -1,0 +1,552 @@
+{
+  "common": {
+    "Header": {
+      "logo": "/logo/logo.webp",
+      "logo_text": "SHOHINI SHOWS",
+      "logo_subtext": "ANAESTHESIA",
+      "links": [
+        { "name": "Home", "href": "/" },
+        { "name": "About", "href": "/about" },
+        { "name": "Blog", "href": "/blog" },
+        { "name": "Categories", "href": "/categories" },
+        { "name": "FAQ", "href": "/faq" },
+        { "name": "Contact", "href": "/contact" }
+      ],
+      "search_aria": "Search articles",
+      "search_placeholder": "Search reflections, topics, or categories...",
+      "search_empty": "No articles matched your search.",
+      "menu_toggle_aria": "Toggle navigation menu",
+      "close_aria": "Close"
+    },
+    "Footer": {
+      "logo": "/logo/logo-w.webp",
+      "logo_text": "SHOHINI SHOWS",
+      "logo_subtext": "ANAESTHESIA",
+      "links": [
+        { "name": "Home", "href": "/" },
+        { "name": "About", "href": "/about" },
+        { "name": "Blog", "href": "/blog" },
+        { "name": "FAQ", "href": "/faq" },
+        { "name": "Privacy Policy", "href": "#privacy" },
+        { "name": "Medical Disclaimer", "href": "#disclaimer" }
+      ],
+      "socials": [
+        { "name": "Facebook", "href": "https://facebook.com" },
+        { "name": "Instagram", "href": "https://instagram.com" },
+        { "name": "LinkedIn", "href": "https://linkedin.com" },
+        { "name": "YouTube", "href": "https://youtube.com" }
+      ],
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": {
+        "name": "Lestow",
+        "href": "https://lestow.com/"
+      },
+      "disclaimer": "The content on this website is for educational and reflective purposes only. It is not a substitute for professional medical advice, clinical assessment, formal training or current clinical guidelines. Patient confidentiality and professional obligations are respected in all published material.",
+      "privacy_title": "Editorial & Patient-Privacy Policy",
+      "privacy_body": "Shohini Shows Anaesthesia respects patient confidentiality and reader privacy. All published material follows strict clinical ethics:",
+      "privacy_points": [
+        "All names, exact dates, hospital identifiers, record numbers, and clinical photographs with identifiers are removed.",
+        "Rare diagnoses, unusual events, or combinations of details that could identify someone are omitted or altered.",
+        "Confidential records, monitor screenshots, and clinical images are never published without appropriate authorisation and consent.",
+        "Personal reflections are clearly distinguished from established clinical guidance and never offer personalised medical advice."
+      ],
+      "disclaimer_title": "Medical Disclaimer"
+    },
+    "BackToTop": {
+      "aria_label": "Back to top"
+    },
+    "Breadcrumb": {
+      "home_label": "Home"
+    }
+  },
+  "categories": {
+    "Healthcare": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "Shohini Shows Anaesthesia | Behind the Drapes, Beyond the Medicine",
+                "description": "Reflections on anaesthesia, life in the operating theatre, clinical learning, and the human side of medicine."
+              },
+              "components": [
+                { "key": "HeroSection", "component": "Hero" },
+                { "key": "CategoriesSection", "component": "Categories" },
+                { "key": "FeaturedArticleSection", "component": "FeaturedArticle" },
+                { "key": "LatestBlogSection", "component": "LatestBlog" },
+                { "key": "MeetShohiniSection", "component": "MeetShohini" }
+              ]
+            },
+            "about": {
+              "title": "About",
+              "pageName": "About",
+              "metadata": {
+                "title": "About Dr. Shohini Das (MBBS, MD) | Shohini Shows Anaesthesia",
+                "description": "Dr. Shohini Das (MBBS, MD) is an anaesthesiologist with 7+ years of clinical experience across perioperative care, airway management, and regional anaesthesia."
+              },
+              "components": [
+                { "key": "AboutBioSection", "component": "AboutBio" },
+                { "key": "AboutPillarsSection", "component": "AboutPillars" }
+              ]
+            },
+            "blog": {
+              "title": "Blog",
+              "pageName": "Blog",
+              "metadata": {
+                "title": "Blog & Reflections | Shohini Shows Anaesthesia",
+                "description": "Explore essays, operating theatre stories, and clinical reflections on anaesthesia and patient care."
+              },
+              "components": [
+                { "key": "BlogListSection", "component": "BlogList" }
+              ]
+            },
+            "categories": {
+              "title": "Categories",
+              "pageName": "Categories",
+              "metadata": {
+                "title": "Categories | Shohini Shows Anaesthesia",
+                "description": "Browse themes across clinical anaesthesia, operating theatre life, and medical humanity."
+              },
+              "components": [
+                { "key": "CategoriesOverviewSection", "component": "CategoriesOverview" }
+              ]
+            },
+            "contact": {
+              "title": "Contact",
+              "pageName": "Contact",
+              "metadata": {
+                "title": "Contact | Shohini Shows Anaesthesia",
+                "description": "Connect with Shohini for reader notes, speaking invitations, or medical writing collaborations."
+              },
+              "components": [
+                { "key": "ContactSection", "component": "Contact" }
+              ]
+            },
+            "faq": {
+              "title": "FAQ",
+              "pageName": "FAQ",
+              "metadata": {
+                "title": "Frequently Asked Questions | Shohini Shows Anaesthesia",
+                "description": "Answers to common questions about anaesthesia, operating theatre care, and this medical blog."
+              },
+              "components": [
+                { "key": "FaqSection", "component": "Faq" }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "A PERSONAL MEDICAL BLOG",
+              "title_line_1": "Behind the Drapes,",
+              "title_line_2": "Beyond the Medicine.",
+              "description": "Reflections on anaesthesia, life in the operating theatre, clinical learning, and the human side of medicine.",
+              "button_text": "Explore the Blog",
+              "button_href": "/blog",
+              "image": "/img/hero-anaesthesia.webp",
+              "image_alt": "Anaesthesiologist in surgical cap and mask inside the operating theatre"
+            },
+            "categories": {
+              "id": "categories",
+              "eyebrow": "EXPLORE THE CATEGORIES",
+              "page_title": "Explore the",
+              "page_title_highlight": "Categories",
+              "page_subtitle": "Six recurring themes that capture the science, quiet vigilance, and human warmth of anaesthesia.",
+              "all_label": "All Articles",
+              "items": [
+                {
+                  "id": "life-behind-the-drapes",
+                  "title": "Life Behind the Drapes",
+                  "description": "Personal experiences and observations from the operating theatre: the pace, preparation, teamwork and moments that stay with you.",
+                  "icon": "ot-light"
+                },
+                {
+                  "id": "the-anaesthesia-chronicles",
+                  "title": "The Anaesthesia Chronicles",
+                  "description": "Clinical reflections, interesting learning points and case-based discussions, written in an educational and appropriately de-identified way.",
+                  "icon": "book"
+                },
+                {
+                  "id": "the-human-side-of-medicine",
+                  "title": "The Human Side of Medicine",
+                  "description": "Writing about empathy, fear, trust, communication, responsibility and the vulnerability involved in medical care.",
+                  "icon": "heart-hand"
+                },
+                {
+                  "id": "notes-of-an-anaesthesiologist",
+                  "title": "Notes of an Anaesthesiologist",
+                  "description": "Professional growth, uncertainty, confidence, mistakes, resilience and the transition from training into independent practice.",
+                  "icon": "notes"
+                },
+                {
+                  "id": "beyond-the-operating-theatre",
+                  "title": "Beyond the Operating Theatre",
+                  "description": "Life outside medicine, identity, rest, relationships and the challenge of maintaining a life beyond work.",
+                  "icon": "coffee"
+                },
+                {
+                  "id": "the-science-of-anaesthesia",
+                  "title": "The Science of Anaesthesia",
+                  "description": "Accessible explanations of anaesthesia concepts for students, colleagues and curious readers.",
+                  "icon": "flask"
+                }
+              ]
+            },
+            "featured_article": {
+              "id": "featured",
+              "slug": "why-i-want-to-talk-about-anaesthesia",
+              "eyebrow": "FEATURED ARTICLE",
+              "title": "Why I Want to Talk About Anaesthesia",
+              "description": "There is a particular kind of work that happens behind the operating theatre doors. It is often quiet, frequently invisible, and essential to everything that follows.",
+              "button_text": "Read Article",
+              "category": "Life Behind the Drapes",
+              "author": "Shohini",
+              "read_time": "7 min read",
+              "date": "Mar 10, 2025",
+              "image": "/img/featured-monitor.webp",
+              "image_alt": "Operating theatre anaesthesia workstation monitor showing vital signs",
+              "lead_quote": "There is a particular kind of work that happens behind the operating theatre doors. It is often quiet, frequently invisible to the outside world, and essential to everything that follows. Anaesthesia is sometimes described in terms of sleep, pain relief and vital signs. Those descriptions are important, but they do not tell the whole story.",
+              "full_content": [
+                "For an anaesthesiologist, every case begins before the first incision. It begins with preparation, assessment, anticipation and a series of decisions shaped by the patient in front of us. It asks us to understand physiology, recognise risk, plan for uncertainty and remain attentive while the rest of the room is focused on the operation.",
+                "I want to write about this world as I experience it: not as a textbook and not as a collection of perfect stories, but as an honest account of a profession that is demanding, technical and deeply human.",
+                "There are clinical lessons worth revisiting, moments of teamwork worth acknowledging, and experiences that change the way we think. There are also difficult days, unanswered questions, fatigue, self-doubt and the gradual process of becoming more capable. I hope to make space for all of these.",
+                "This blog will bring together reflections from the operating theatre, accessible discussions about anaesthesia, and thoughts on the human side of medicine. Some entries may be written for students and fellow clinicians; others may be for anyone curious about what happens behind the drapes.",
+                "Above all, I want this to be a space for thoughtful writing. The stories shared here will respect patient confidentiality and professional boundaries. Clinical experiences will be appropriately de-identified, and educational posts will not replace formal training, current guidelines or individual medical advice."
+              ],
+              "callout_title": "Welcome to Shohini Shows Anaesthesia.",
+              "callout_text": "This is my attempt to tell the stories of a profession that is often unseen, but never uneventful."
+            },
+            "latest_blog": {
+              "id": "blog",
+              "eyebrow": "LATEST FROM THE BLOG",
+              "page_title": "The",
+              "page_title_highlight": "Journal",
+              "page_subtitle": "Stories, clinical reflections, and quiet moments from inside and outside the operating theatre.",
+              "read_more_text": "Read Article",
+              "back_to_blog": "Back to All Articles",
+              "autoplay_ms": 4200,
+              "prev_aria": "Previous articles",
+              "next_aria": "Next articles",
+              "detail_labels": {
+                "by_prefix": "By",
+                "about_author_label": "About the Author",
+                "author_name": "Dr. Shohini Das",
+                "author_degree": "MBBS, MD · Anaesthesiologist",
+                "categories_title": "Categories",
+                "popular_posts_title": "Recent Posts",
+                "related_articles_title": "Related Articles",
+                "share_aria": "Share article",
+                "copied_label": "Link copied",
+                "bookmark_aria": "Bookmark article"
+              },
+              "list_labels": {
+                "articles_word": "Articles",
+                "in_category_suffix": "in this Category",
+                "all_categories_suffix": "across All Categories",
+                "sort_label": "Sort by:",
+                "sort_latest": "Latest",
+                "sort_oldest": "Oldest",
+                "sort_title": "Title A–Z",
+                "all_categories_title": "All Categories",
+                "popular_category_title": "Recent Posts"
+              },
+              "items": [
+                {
+                  "slug": "why-i-chose-anaesthesia",
+                  "title": "Why I Chose Anaesthesia",
+                  "category": "Notes of an Anaesthesiologist",
+                  "author": "Shohini",
+                  "read_time": "5 min read",
+                  "date": "Feb 18, 2025",
+                  "image": "/img/blog-1.webp",
+                  "image_alt": "Intravenous drip line in sharp focus inside a quiet operating room",
+                  "excerpt": "Drawn to acute physiology, calm crisis management, and the privilege of reassuring a patient in their most vulnerable sixty seconds.",
+                  "lead_quote": "People often ask why someone chooses a specialty where patients rarely remember your face once the procedure ends. For me, that quiet trust is the very heart of anaesthesia.",
+                  "full_content": [
+                    "Anaesthesia demands real-time pharmacology, steady hands during sudden airway or haemodynamic shifts, and a presence calm enough to anchor the entire operating room.",
+                    "In the sixty seconds before induction, patients hand over their breathing, their comfort, and their safety to someone they may have met only that morning. Meeting that vulnerability with warmth and clinical readiness never stops feeling meaningful.",
+                    "Choosing this path meant choosing a discipline where preparation, teamwork, and quiet vigilance speak louder than spotlight."
+                  ],
+                  "callout_title": "A Specialty of Quiet Trust.",
+                  "callout_text": "We measure a good day not by applause, but by a patient waking up calm, warm, and free of pain."
+                },
+                {
+                  "slug": "the-doctor-nobody-sees",
+                  "title": "The Doctor Nobody Sees",
+                  "category": "Life Behind the Drapes",
+                  "author": "Shohini",
+                  "read_time": "6 min read",
+                  "date": "Feb 25, 2025",
+                  "image": "/img/blog-2.webp",
+                  "image_alt": "Doctor tying surgical scrub cap before stepping into the operating room",
+                  "excerpt": "Between pre-op reassurance and post-op awakening, much of our finest clinical work looks like nothing went wrong at all.",
+                  "lead_quote": "When an anaesthetic goes well, the surgery proceeds smoothly, blood pressure stays steady, pain is controlled, and the patient wakes up comfortably—almost as though it happened effortlessly.",
+                  "full_content": [
+                    "Behind that stillness are dozens of small anticipatory decisions made minute by minute at the head end of the table.",
+                    "Adjusting ventilation before a surgical step, titrating analgesia before pain arrives, watching subtle trends on the monitor—these invisible interventions define perioperative safety.",
+                    "Being unseen does not mean being unessential; it means our vigilance succeeded silently."
+                  ],
+                  "callout_title": "Invisible Vigilance.",
+                  "callout_text": "The calmest operating rooms are built on hundreds of quiet decisions made before anything goes wrong."
+                },
+                {
+                  "slug": "what-happens-behind-the-ot-doors",
+                  "title": "What Happens Behind the OT Doors?",
+                  "category": "The Human Side of Medicine",
+                  "author": "Shohini",
+                  "read_time": "5 min read",
+                  "date": "Mar 04, 2025",
+                  "image": "/img/blog-3.webp",
+                  "image_alt": "Closed stainless-steel double doors beneath an illuminated Operating Theatre sign",
+                  "excerpt": "Stepping past the stainless-steel doors reveals an orchestra of preparation, checklists, warmth, and quiet human connection.",
+                  "lead_quote": "To families waiting outside, the operating theatre doors look cold and forbidding. Inside, teams check warm blankets, calibrate monitors, and speak gently to ease anxious minds.",
+                  "full_content": [
+                    "Before anyone enters, the workstation is tested, airway equipment is laid out to size, and medications are double-checked and labelled.",
+                    "Every safety checklist item exists to protect a real person on the table—and every member of the team has a voice in keeping that promise.",
+                    "Understanding what unfolds inside those rooms turns fear into quiet confidence."
+                  ],
+                  "callout_title": "Humanity Inside the Sterile Zone.",
+                  "callout_text": "Behind steel doors and surgical drapes, care is always personal."
+                },
+                {
+                  "slug": "the-responsibility-of-putting-someone-to-sleep",
+                  "title": "The Responsibility of Putting Someone to Sleep",
+                  "category": "The Anaesthesia Chronicles",
+                  "author": "Shohini",
+                  "read_time": "7 min read",
+                  "date": "Mar 04, 2025",
+                  "image": "/img/blog-4.webp",
+                  "image_alt": "Anaesthetic face mask and breathing circuit over sterile surgical drape",
+                  "excerpt": "The trust, planning and vigilance involved in anaesthesia, and why it is a responsibility I take deeply.",
+                  "lead_quote": "Every time a patient closes their eyes under anaesthesia, they entrust us with their breath, circulation, and safe return.",
+                  "full_content": [
+                    "Before induction, every airway plan, backup device, and medication dose is considered with quiet care.",
+                    "That responsibility never becomes routine—and it is precisely what keeps us sharp, humble, and attentive."
+                  ],
+                  "callout_title": "Trust at the Head of the Table.",
+                  "callout_text": "Safety is never accidental; it is prepared before the room goes quiet."
+                },
+                {
+                  "slug": "the-art-of-remaining-calm",
+                  "title": "The Art of Remaining Calm When Everything Is Not Calm",
+                  "category": "Beyond the Operating Theatre",
+                  "author": "Shohini",
+                  "read_time": "8 min read",
+                  "date": "Mar 25, 2025",
+                  "image": "/img/blog-5.webp",
+                  "image_alt": "Precision clinical safety and anaesthesia monitoring in operating room",
+                  "excerpt": "Reflections on staying steady, making decisions and supporting the team when things are not straightforward.",
+                  "lead_quote": "Calmness in the operating theatre is rarely the absence of urgency; it is clarity under pressure.",
+                  "full_content": [
+                    "When vital signs shift unexpectedly, the tone of voice at the head end sets the emotional temperature for the entire room.",
+                    "Slowing down one's breathing, communicating clearly, and moving step by step turns chaos into coordinated action."
+                  ],
+                  "callout_title": "Steady Hands, Steady Voice.",
+                  "callout_text": "Calm is contagious in the operating theatre."
+                },
+                {
+                  "slug": "a-day-in-the-operating-theatre",
+                  "title": "A Day in the Operating Theatre",
+                  "category": "The Science of Anaesthesia",
+                  "author": "Shohini",
+                  "read_time": "5 min read",
+                  "date": "Feb 03, 2025",
+                  "image": "/img/blog-6.webp",
+                  "image_alt": "Illuminated circular LED operating theatre surgical lamps",
+                  "excerpt": "More than just a routine: the rhythm, teamwork and small moments that make each day unique.",
+                  "lead_quote": "No two theatre lists ever unfold identically, even when the schedule looks familiar on paper.",
+                  "full_content": [
+                    "From morning machine checks to final recovery handovers, each patient brings their own physiology, story, and questions.",
+                    "Between cases, brief conversations with nurses, surgeons, and trainees weave together the shared rhythm of the day."
+                  ],
+                  "callout_title": "The Rhythm of the OT.",
+                  "callout_text": "Every case is a collaboration built on quiet respect."
+                },
+                {
+                  "slug": "the-first-time-i-felt-like-a-real-anaesthesiologist",
+                  "title": "The First Time I Felt Like a Real Anaesthesiologist",
+                  "category": "The Anaesthesia Chronicles",
+                  "author": "Shohini",
+                  "read_time": "7 min read",
+                  "date": "Feb 12, 2025",
+                  "image": "/img/blog-7.webp",
+                  "image_alt": "Anaesthesiologist checking patient vital signs monitor in operating theatre",
+                  "excerpt": "A moment of clarity, responsibility and quiet confidence in the operating theatre.",
+                  "lead_quote": "Confidence in medicine rarely arrives all at once; it settles quietly the day you realize your hands stayed steady when the room needed you most.",
+                  "full_content": [
+                    "During early residency, every alarm feels louder than it is and every decision carries the weight of a first time.",
+                    "Then one night shift, a sudden bronchospasm turned quiet preparation into calm, instinctive action—and something shifted permanently."
+                  ],
+                  "callout_title": "Growing Into the Role.",
+                  "callout_text": "True confidence is quiet, prepared, and deeply respectful of physiology."
+                },
+                {
+                  "slug": "things-medical-college-never-prepared-me-for",
+                  "title": "Things Medical College Never Prepared Me For",
+                  "category": "Notes of an Anaesthesiologist",
+                  "author": "Shohini",
+                  "read_time": "6 min read",
+                  "date": "Feb 10, 2025",
+                  "image": "/img/blog-8.webp",
+                  "image_alt": "Clinical stethoscope resting on medical textbook and handwritten notebook",
+                  "excerpt": "The real-life lessons, challenges and human moments that go beyond textbooks.",
+                  "lead_quote": "Textbooks teach dosages and receptor pathways, but they rarely teach how to steady a trembling hand before induction.",
+                  "full_content": [
+                    "No syllabus explains the silence of a 3 a.m. emergency call or the warmth of holding an anxious patient's hand.",
+                    "Those human lessons are learned beside mentors, nurses, and patients who trust us."
+                  ],
+                  "callout_title": "Beyond the Textbook.",
+                  "callout_text": "Medicine is equal parts science, presence, and empathy."
+                },
+                {
+                  "slug": "listening-before-the-mask-goes-on",
+                  "title": "Listening Before the Mask Goes On",
+                  "category": "The Human Side of Medicine",
+                  "author": "Shohini",
+                  "read_time": "4 min read",
+                  "date": "Jan 28, 2025",
+                  "image": "/img/blog-9.webp",
+                  "image_alt": "Doctor speaking warmly with patient during pre-operative consultation",
+                  "excerpt": "Why two minutes of unhurried conversation in pre-op can change a patient's entire surgical memory.",
+                  "lead_quote": "Patients may forget the drugs we used, but they always remember how safe they felt before falling asleep.",
+                  "full_content": [
+                    "Asking what worries someone most—pain, nausea, or simply not waking up—opens a door to genuine reassurance.",
+                    "Gentle words are often the finest premedication we can offer."
+                  ],
+                  "callout_title": "Words Before Medication.",
+                  "callout_text": "Reassurance is an essential part of safe anaesthesia."
+                },
+                {
+                  "slug": "the-science-of-waking-up-gently",
+                  "title": "The Science of Waking Up Gently",
+                  "category": "The Science of Anaesthesia",
+                  "author": "Shohini",
+                  "read_time": "6 min read",
+                  "date": "Jan 19, 2025",
+                  "image": "/img/blog-10.webp",
+                  "image_alt": "Calm post-anaesthesia recovery room bay in soft natural daylight",
+                  "excerpt": "How careful titration, warming, and timing shape a smooth emergence from anaesthesia.",
+                  "lead_quote": "Emergence is not merely turning off a dial; it is a carefully orchestrated return to comfort and awareness.",
+                  "full_content": [
+                    "Keeping normothermia, anticipating postoperative pain, and minimizing airway irritation all converge in the final minutes of surgery.",
+                    "When a patient opens their eyes calmly and asks if the operation has started yet, the art and science align."
+                  ],
+                  "callout_title": "Smooth Emergence.",
+                  "callout_text": "A gentle awakening begins long before the last suture."
+                }
+              ]
+            },
+            "meet_shohini": {
+              "id": "about",
+              "eyebrow": "MEET SHOHINI",
+              "doctor_name": "Dr. Shohini Das",
+              "doctor_degree": "MBBS, MD · Anaesthesiologist",
+              "title": "An Anaesthesiologist, a Learner, a Writer.",
+              "description": "I'm Dr. Shohini Das (MBBS, MD) — an anaesthesiologist sharing real experiences, clinical insights and reflections on the practice of anaesthesia and life beyond the operating theatre.",
+              "button_text": "More About Me",
+              "button_href": "/about",
+              "image": "/img/about-shohini.webp",
+              "image_alt": "Dr. Shohini Das smiling in a white coat and stethoscope",
+              "extended_bio": [
+                "Dr. Shohini Das is an anaesthesiologist (MBBS, MD) who graduated from Dr. D. Y. Patil Medical College, Pune, with over seven years of clinical experience across various disciplines, including gynaecology, paediatrics and general medicine, prior to specialising in anaesthesiology.",
+                "She completed her MBBS from the prestigious Bankura Sammilani Medical College and Hospital (BSMCH), West Bengal. Her professional journey has taken her through several reputed institutions, including Mission Hospital, Durgapur, IQ City Medical College and Hospital, and healthcare facilities under the Steel Authority of India Limited (SAIL), alongside running her own private medical practice in Durgapur.",
+                "Her areas of professional interest include perioperative care, airway management, regional anaesthesia and postoperative pain management. Her postgraduate thesis explored the role of intraperitoneal bupivacaine, with and without dexamethasone, in postoperative pain management following laparoscopic cholecystectomy, alongside a published case report on pulmonary oedema in a patient with congestive cardiac failure undergoing ERCP.",
+                "Driven by persistence and curiosity, Dr. Das found her true calling in anaesthesiology. Beyond medicine, she enjoys singing, sketching, painting, writing, photography, travelling, reading novels and meeting new people—and looks forward to connecting and exchanging knowledge with fellow anaesthesiologists."
+              ],
+              "highlights": [
+                "MBBS (BSMCH) · MD (Pune)",
+                "7+ Years Clinical Experience",
+                "Perioperative & Regional Care",
+                "Published Researcher & Writer"
+              ],
+              "pillars_eyebrow": "EDITORIAL & PRIVACY STANDARDS",
+              "pillars_title": "Written with Care & Confidentiality",
+              "pillars_subtitle": "Every reflection on Shohini Shows Anaesthesia follows strict patient-privacy and clinical-integrity standards.",
+              "pillars": [
+                {
+                  "icon": "shield",
+                  "title": "Strict Patient De-Identification",
+                  "description": "Names, exact dates, hospital identifiers, record numbers, and any combination of details that could identify someone are always removed."
+                },
+                {
+                  "icon": "book",
+                  "title": "Reflection vs. Clinical Guidance",
+                  "description": "Personal narratives are clearly distinguished from established clinical guidelines. Educational claims are verified against authoritative sources."
+                },
+                {
+                  "icon": "heart",
+                  "title": "Humanity & Professional Boundaries",
+                  "description": "No confidential records or clinical images are ever shared without consent, and no post replaces formal training or individual medical advice."
+                }
+              ]
+            },
+            "contact": {
+              "eyebrow": "GET IN TOUCH",
+              "title": "Write to",
+              "title_highlight": "Shohini",
+              "subtitle": "Have a question about anaesthesia, a topic you would love to read about, or a reflective note to share? Send a message below.",
+              "email_label": "Editorial Email",
+              "email": "shohinidas75@gmail.com",
+              "phone_label": "Phone",
+              "phone": "7548000733",
+              "phone_href": "tel:7548000733",
+              "location_label": "Practice & Writing",
+              "location": "Operating Theatre & Clinical Journal",
+              "name_placeholder": "Your Name *",
+              "email_placeholder": "Your Email *",
+              "phone_placeholder": "Phone Number *",
+              "topic_placeholder": "Topic / Subject *",
+              "inquiry_placeholder": "Inquiry Type *",
+              "inquiry_options": [
+                "Reader Question",
+                "Blog Topic Suggestion",
+                "Academic / Speaking Invitation",
+                "Medical Writing Collaboration"
+              ],
+              "message_placeholder": "Your Message *",
+              "submit_button": "Send Message",
+              "error_required": "Please complete all fields before sending.",
+              "success_title": "Message Received",
+              "success_message": "Thank you for writing to Shohini Shows Anaesthesia. Your note has been received with appreciation.",
+              "reset_button": "Send Another Note"
+            },
+            "faq": {
+              "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+              "title": "Common",
+              "title_highlight": "Questions",
+              "subtitle": "Clear, reassuring answers to questions patients, students, and curious readers often ask about anaesthesia.",
+              "items": [
+                {
+                  "question": "What does an anaesthesiologist actually do during surgery?",
+                  "answer": "Beyond helping you fall asleep safely, your anaesthesiologist continuously monitors your heart rate, blood pressure, oxygen levels, breathing, fluid balance, and pain control every second of the procedure until you wake up comfortably."
+                },
+                {
+                  "question": "Is it normal to feel nervous before going into the operating theatre?",
+                  "answer": "Completely normal. Most patients feel anxious right before surgery, and sharing those worries during the pre-anaesthesia check allows your team to explain every step and keep you calm and supported."
+                },
+                {
+                  "question": "Why am I asked to fast before an anaesthetic?",
+                  "answer": "Fasting keeps your stomach empty so that protective airway reflexes are never challenged while you are under anaesthesia, making the entire procedure as safe as possible."
+                },
+                {
+                  "question": "What is the difference between general and regional anaesthesia?",
+                  "answer": "General anaesthesia puts your whole body into a controlled, reversible state of sleep, whereas regional anaesthesia (such as a spinal or nerve block) numbs a specific area of the body while keeping you comfortable or lightly sedated."
+                },
+                {
+                  "question": "Can I share a topic or question for a future blog essay?",
+                  "answer": "Yes! Readers, patients, and trainees are always welcome to suggest topics or reflective questions through the Contact page."
+                },
+                {
+                  "question": "Does this blog provide personal medical advice?",
+                  "answer": "No. Every essay on Shohini Shows Anaesthesia is written for educational and reflective purposes only and should never replace an in-person consultation with your own doctor or anaesthesia team."
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
